@@ -11,8 +11,6 @@
 <img src="https://github.com/idmwy/PaddlePaddle/blob/master/n1.png" width="250"/>
 <img src="https://github.com/idmwy/PaddlePaddle/blob/master/i1.png" width="250"/>
 
-
-
 ### 二、加载预训练模型
 PaddleHub提供了病灶分析和肺部分割的Module，即Pneumonia_CT_LKM_PP，包含病灶分割和肺部分割2个模块，都是基于UNet进行一系列优化。
 
@@ -21,3 +19,13 @@ PaddleHub对于支持一键预测的module，可以调用module的相应预测AP
 
 ### 四、 后处理
 通过一定的后处理，将肺部分割结果映射到原图上，再将病灶分割和肺部分割融合到一张图上可视化。
+
+<img src="https://github.com/idmwy/PaddlePaddle/blob/master/n2.png" width="512"/>
+
+<img src="https://github.com/idmwy/PaddlePaddle/blob/master/i2.png" width="512"/>
+
+<img src="https://github.com/idmwy/PaddlePaddle/blob/master/n3.png" width="250"/>
+<img src="https://github.com/idmwy/PaddlePaddle/blob/master/i3.png" width="250"/>
+
+
+
