@@ -8,6 +8,8 @@
 
 关于dcm医学影像参考：https://baike.baidu.com/item/DICOM/2171358?fr=aladdin
 
+![Infection](https://github.com/idmwy/PaddlePaddle/blob/master/i1.png)
+
 ### 二、加载预训练模型
 PaddleHub提供了病灶分析和肺部分割的Module，即Pneumonia_CT_LKM_PP，包含病灶分割和肺部分割2个模块，都是基于UNet进行一系列优化。
 
