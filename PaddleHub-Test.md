@@ -37,3 +37,5 @@ PaddleHub对于支持一键预测的module，可以调用module的相应预测AP
 
 ## 小结
 因时间有限，目前只显示了一张肺部CT的片子受感染的情况，预计要显示一个人所有的片子，而且可以进行交互，如果能显示成3D模型会更好，不知道PaddleHub是否有这个资源。
+
+开源代码： https://aistudio.baidu.com/aistudio/projectdetail/780422
